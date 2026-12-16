@@ -1,3 +1,5 @@
+> **This repository has moved.** Development continues in [hubitat-apps/yeelight](https://github.com/thecrazymonkey/hubitat-apps/tree/main/yeelight). This copy is archived and no longer updated.
+
 # Hubitat Yeelight LAN Driver
 
 Local LAN control for Yeelight smart bulbs on Hubitat Elevation. No cloud account or internet connection required — communicates directly over TCP port 55443.
